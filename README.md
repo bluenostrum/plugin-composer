@@ -9,12 +9,14 @@ It is a library for the plugins (`bluenostrum/plugin-phpstan`, `plugin-psalm`, `
 
 ## Installation
 
+The package is private; it is served by the bluenostrum Composer registry, which needs read access
+to the bluenostrum repositories on GitHub:
+
 ```json
 "repositories": [
     {
-        "name": "plugin-composer",
-        "type": "vcs",
-        "url": "https://github.com/bluenostrum/plugin-composer"
+        "type": "composer",
+        "url": "https://bluenostrum.com/packages"
     }
 ]
 ```
