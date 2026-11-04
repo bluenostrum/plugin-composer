@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-11-04
+
 ### Added
 
 - `Project`: a project's `composer.json` at a root, the settings of a plugin under `extra.bluenostrum.<key>`, the shared `extra.bluenostrum.exclude`, the packages of `<vendor>/composer/installed.json`, the vendor directory, and `relative()`, which normalises a path inside the project.
@@ -14,4 +16,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `InvalidSettings`: the exception carrying every problem at once.
 - `SharedExclusions`: `extra.bluenostrum.exclude`, validated and expanded against the root, with the rules and messages the plugins shared as copies.
 
-[Unreleased]: https://github.com/bluenostrum/plugin-composer/commits/main
+[Unreleased]: https://github.com/bluenostrum/plugin-composer/compare/1.0.0...HEAD
+[1.0.0]: https://github.com/bluenostrum/plugin-composer/releases/tag/1.0.0
