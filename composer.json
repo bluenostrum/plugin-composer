@@ -1,0 +1,99 @@
+{
+    "name": "bluenostrum/plugin-composer",
+    "description": "What every bluenostrum tool plugin shares: the project's composer.json and installed packages, the settings problems, and the paths every tool leaves alone",
+    "license": "proprietary",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Antonio del Olmo",
+            "email": "adelolmo@bluenostrum.com"
+        }
+    ],
+    "require": {
+        "php": "^8.5.12"
+    },
+    "require-dev": {
+        "bluenostrum/plugin-captainhook": "^2.2.1",
+        "bluenostrum/plugin-dependency-analyser": "^2.1",
+        "bluenostrum/plugin-infection": "^2.0",
+        "bluenostrum/plugin-phpcs": "^2.0",
+        "bluenostrum/plugin-phpstan": "^2.3",
+        "bluenostrum/plugin-phpunit": "^1.0",
+        "bluenostrum/plugin-psalm": "^1.1",
+        "bluenostrum/plugin-rector": "^2.0",
+        "php-parallel-lint/php-parallel-lint": "^1.4",
+        "roave/security-advisories": "dev-latest"
+    },
+    "repositories": [
+        {
+            "name": "plugin-captainhook",
+            "type": "vcs",
+            "url": "https://github.com/bluenostrum/plugin-captainhook"
+        },
+        {
+            "name": "plugin-dependency-analyser",
+            "type": "vcs",
+            "url": "https://github.com/bluenostrum/plugin-dependency-analyser"
+        },
+        {
+            "name": "plugin-infection",
+            "type": "vcs",
+            "url": "https://github.com/bluenostrum/plugin-infection"
+        },
+        {
+            "name": "plugin-phpcs",
+            "type": "vcs",
+            "url": "https://github.com/bluenostrum/plugin-phpcs"
+        },
+        {
+            "name": "plugin-phpstan",
+            "type": "vcs",
+            "url": "https://github.com/bluenostrum/plugin-phpstan"
+        },
+        {
+            "name": "plugin-phpunit",
+            "type": "vcs",
+            "url": "https://github.com/bluenostrum/plugin-phpunit"
+        },
+        {
+            "name": "plugin-psalm",
+            "type": "vcs",
+            "url": "https://github.com/bluenostrum/plugin-psalm"
+        },
+        {
+            "name": "plugin-rector",
+            "type": "vcs",
+            "url": "https://github.com/bluenostrum/plugin-rector"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Bluenostrum\\Composer\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Bluenostrum\\Composer\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "bluenostrum/plugin-*": true,
+            "captainhook/captainhook-phar": true,
+            "captainhook/plugin-composer": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "ergebnis/composer-normalize": true,
+            "infection/extension-installer": true
+        },
+        "sort-packages": true
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        },
+        "captainhook": {
+            "config": "vendor/bluenostrum/plugin-captainhook/captainhook.json",
+            "force-install": true
+        }
+    }
+}
