@@ -30,6 +30,7 @@ Iterate with scoped runs of the tools, then run `composer pre-commit` once. Ever
 - `src/Problems.php` — Collects problems, one line each with its fix, and the checks every setting shares: lists, entries with known fields, lists of non-blank strings, reasons, paths outside the project.
 - `src/InvalidSettings.php` — The exception a plugin throws with every problem: `<file> <fault>:` then one problem per line.
 - `src/SharedExclusions.php` — Validates `extra.bluenostrum.exclude`: a list of objects of `paths` and `reason`; each path normalised by `Project::relative()`, expanded with `glob()` against the root (only `*` a wildcard: `?` and `[` escaped in the path, `*`, `?` and `[` in the root), refused when it is outside the project, the whole project, matches nothing, or covers a layout directory (`bin`, `public`, `src`, `tests`, in that order) by being it or matching every entry `scandir()` lists directly inside it, one problem per directory. Returns the matches relative to the root; the plugin takes them as its tool needs.
+- `src/Values.php` — `map()`, `string()` and `strings()`: a value of `composer.json` read leniently as the shape a plugin expects, else as nothing, for the plugins to share instead of keeping copies.
 - `tests/` — One test per class, each asserting whole messages; `tests/TemporaryProject.php` lays a throwaway project out.
 
 ## Development Standards

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `Values`: `map()`, `string()` and `strings()`, a value of `composer.json` read leniently as the shape a plugin expects, else as nothing; the helpers the plugins kept as private copies.
+
 ## [1.0.0] - 2026-11-04
 
 ### Added

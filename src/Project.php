@@ -61,7 +61,7 @@ final readonly class Project
     /** @return array<mixed> what extra.bluenostrum holds, or nothing */
     private function bluenostrum(): array
     {
-        return $this->map($this->map($this->composer['extra'] ?? null)['bluenostrum'] ?? null);
+        return Values::map(Values::map($this->composer['extra'] ?? null)['bluenostrum'] ?? null);
     }
 
     /**
@@ -136,7 +136,7 @@ final readonly class Project
             return [];
         }
 
-        $packages = $this->map(self::decode($file)['packages'] ?? null);
+        $packages = Values::map(self::decode($file)['packages'] ?? null);
 
         $installed = [];
 
@@ -149,12 +149,6 @@ final readonly class Project
         }
 
         return $installed;
-    }
-
-    /** @return array<mixed> the value when it is an array, else none */
-    private function map(mixed $value): array
-    {
-        return is_array($value) ? $value : [];
     }
 
     /**
@@ -201,7 +195,7 @@ final readonly class Project
      */
     public function vendor(): string
     {
-        return $this->vendorIn($this->map($this->composer['config'] ?? null)['vendor-dir'] ?? null);
+        return $this->vendorIn(Values::map($this->composer['config'] ?? null)['vendor-dir'] ?? null);
     }
 
     /** The vendor directory config.vendor-dir names when it is one inside the project, else vendor. */
