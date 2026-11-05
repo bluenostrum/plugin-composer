@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-05
+
 ### Added
 
 - `Values`: `map()`, `string()` and `strings()`, a value of `composer.json` read leniently as the shape a plugin expects, else as nothing; the helpers the plugins kept as private copies.
@@ -20,5 +22,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `InvalidSettings`: the exception carrying every problem at once.
 - `SharedExclusions`: `extra.bluenostrum.exclude`, validated and expanded against the root, with the rules and messages the plugins shared as copies.
 
-[Unreleased]: https://github.com/bluenostrum/plugin-composer/compare/1.0.0...HEAD
+[Unreleased]: https://github.com/bluenostrum/plugin-composer/compare/1.1.0...HEAD
+[1.1.0]: https://github.com/bluenostrum/plugin-composer/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/bluenostrum/plugin-composer/releases/tag/1.0.0
