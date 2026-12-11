@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-11
+
+### Changed
+
+- Develops against the bluenostrum plugins' PHP 8.6 releases: `plugin-captainhook` `^2.4.0`, `plugin-dependency-analyser` `^2.3.0`, `plugin-infection` `^2.1.0`, `plugin-phpcs` `^2.2.0`, `plugin-phpstan` `^2.6.0`, `plugin-phpunit` `^1.3.0` and `plugin-rector` `^2.3.1`; the runtime requirements are unchanged.
+- CI runs on `actions/checkout` v7 and `actions/cache` v6.
+
 ## [1.2.0] - 2026-11-20
 
 ### Changed
@@ -28,7 +35,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `InvalidSettings`: the exception carrying every problem at once.
 - `SharedExclusions`: `extra.bluenostrum.exclude`, validated and expanded against the root, with the rules and messages the plugins shared as copies.
 
-[Unreleased]: https://github.com/bluenostrum/plugin-composer/compare/1.2.0...HEAD
+[Unreleased]: https://github.com/bluenostrum/plugin-composer/compare/1.2.1...HEAD
+[1.2.1]: https://github.com/bluenostrum/plugin-composer/compare/1.2.0...1.2.1
 [1.2.0]: https://github.com/bluenostrum/plugin-composer/compare/1.1.0...1.2.0
 [1.1.0]: https://github.com/bluenostrum/plugin-composer/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/bluenostrum/plugin-composer/releases/tag/1.0.0
