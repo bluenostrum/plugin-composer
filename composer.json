@@ -1,14 +1,26 @@
 {
     "name": "bluenostrum/plugin-composer",
-    "description": "What every bluenostrum tool plugin shares: the project's composer.json and installed packages, the settings problems, and the paths every tool leaves alone",
+    "description": "The shared library of the bluenostrum tool plugins: a project's composer.json and installed packages, the problems of its settings, and the paths every tool leaves alone",
     "license": "MIT",
     "type": "library",
+    "keywords": [
+        "composer",
+        "composer-plugin",
+        "configuration",
+        "code-quality"
+    ],
     "authors": [
         {
             "name": "Antonio del Olmo",
             "email": "adelolmo@bluenostrum.com"
         }
     ],
+    "homepage": "https://github.com/bluenostrum/plugin-composer",
+    "support": {
+        "issues": "https://github.com/bluenostrum/plugin-composer/issues",
+        "source": "https://github.com/bluenostrum/plugin-composer",
+        "security": "https://github.com/bluenostrum/plugin-composer/security/policy"
+    },
     "require": {
         "php": "^8.6"
     },
