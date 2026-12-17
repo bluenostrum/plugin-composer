@@ -36,12 +36,6 @@
         "php-parallel-lint/php-parallel-lint": "^1.4",
         "roave/security-advisories": "dev-latest"
     },
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://bluenostrum.com/packages"
-        }
-    ],
     "autoload": {
         "psr-4": {
             "Bluenostrum\\Composer\\": "src/"

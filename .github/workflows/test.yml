@@ -64,16 +64,13 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-composer-
 
-      # --- Auth for the private bluenostrum/* Composer packages ---
-      # Requires repo secret: CORE_REPO_TOKEN (a fine-grained, read-only PAT
-      # for the private bluenostrum/* packages composer.json names). The
-      # token reaches this one step only, through COMPOSER_AUTH: nothing
-      # writes it to disk, so neither the tests nor Infection nor any later
-      # step can read it back. Composer hands it to git itself for VCS
-      # clones, so no git configuration is needed.
+      # GITHUB_TOKEN, the run's own token, lifts GitHub's anonymous rate limit
+      # on Composer's downloads. It reaches this one step only, through
+      # COMPOSER_AUTH: nothing writes it to disk, so neither the tests nor
+      # Infection nor any later step can read it back.
       - name: Install dependencies (with dev)
         env:
-          COMPOSER_AUTH: '{"github-oauth": {"github.com": "${{ secrets.CORE_REPO_TOKEN }}"}}'
+          COMPOSER_AUTH: '{"github-oauth": {"github.com": "${{ secrets.GITHUB_TOKEN }}"}}'
         run: composer install --no-interaction --prefer-dist --ansi
 
       - name: Run quality + tests
