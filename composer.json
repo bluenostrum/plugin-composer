@@ -1,7 +1,7 @@
 {
     "name": "bluenostrum/plugin-composer",
     "description": "What every bluenostrum tool plugin shares: the project's composer.json and installed packages, the settings problems, and the paths every tool leaves alone",
-    "license": "proprietary",
+    "license": "MIT",
     "type": "library",
     "authors": [
         {

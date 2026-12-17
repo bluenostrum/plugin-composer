@@ -7,19 +7,13 @@ problems of its settings, and the paths every tool leaves alone under `extra.blu
 It is a library for the plugins (`bluenostrum/plugin-phpstan`, `plugin-psalm`, `plugin-phpunit`,
 `plugin-rector`, …), not a Composer plugin, and a project never requires it itself.
 
+## Before you adopt it
+
+The package is published under the MIT licence. Its API is shaped by what
+the bluenostrum plugins need: a plugin of your own may build on it to read `extra.bluenostrum` and
+refuse settings the same way, under semantic versioning. It needs PHP 8.6 or later.
+
 ## Installation
-
-The package is private; it is served by the bluenostrum Composer registry, which needs read access
-to the bluenostrum repositories on GitHub:
-
-```json
-"repositories": [
-    {
-        "type": "composer",
-        "url": "https://bluenostrum.com/packages"
-    }
-]
-```
 
 ```bash
 composer require bluenostrum/plugin-composer
