@@ -31,25 +31,34 @@ A plugin requires it at run time: Composer loads a plugin's requirements along w
 | `Values` | A value of `composer.json` read leniently, so an entry of an unexpected shape is ignored rather than fatal: `Values::map($value)` is the value when it is an array, else `[]` (`{}` decodes to `[]` too); `Values::string($value)` the value when it is a string, else `null`; `Values::strings($value)` a string as a one-item list, an array's string items in order, else `[]`. |
 | `SharedExclusions` | `SharedExclusions::paths($project, $problems)`: the files and directories `extra.bluenostrum.exclude` matches, relative to the root, with every problem added to `$problems`. |
 
-## extra.bluenostrum.exclude
+## Paths no tool checks
 
-The paths no bluenostrum tool checks, listed once for all of them:
+A path that holds no code to check, such as fixtures, generated files or a test project, goes
+once under `extra.bluenostrum.exclude`, which every bluenostrum tool plugin reads, instead of once
+per tool; `SharedExclusions` reads it:
 
 ```json
 "extra": {
     "bluenostrum": {
         "exclude": [
             {
-                "paths": ["tests/Fixture", "resources/generated/*"],
-                "reason": "Fixtures and generated code hold no code to check."
+                "paths": ["tests/Fixture", "resources/generated/*.php"],
+                "reason": "Fixtures and generated code hold nothing to check."
             }
         ]
     }
 }
 ```
 
-Each entry names its `paths`, relative to the root, and the `reason`. Only `*` is a wildcard, matching
-within one segment. A path is refused when it is absolute or climbs out with `..`, is the whole
-project, matches nothing, or covers a layout directory (`bin`, `public`, `src`, `tests`), by being
-it or matching everything directly inside it, dotfiles included. Each plugin takes the matches as
-its tool needs them.
+Each exclusion holds `paths`, relative to the root, and the `reason` they hold no code to check.
+Only `*` is a wildcard, matching any characters within one path segment, never across `/`; a `?`
+or `[` stands for itself. Each plugin takes the matches as its tool needs them.
+
+`SharedExclusions::paths()` adds a problem for:
+
+- An `exclude` that is no list, an exclusion that is no object of `paths` and `reason`, one
+  without either or with a field it does not know, and a path or reason that is blank.
+- A path that is absolute or climbs out with `..`, is the whole project (`.`), or matches nothing.
+- A path that covers a layout directory, `bin`, `public`, `src` or `tests`, one problem each:
+  one that is the directory, or matches every file and directory directly inside it, dotfiles
+  included (`src/*`, or `src/*.php` when `src` holds PHP files only).
