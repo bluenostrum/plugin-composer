@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-27
+
 ### Changed
 
 - The repository develops against the bluenostrum plugins' public releases.
@@ -54,7 +56,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `InvalidSettings`: the exception carrying every problem at once.
 - `SharedExclusions`: `extra.bluenostrum.exclude`, validated and expanded against the root, with the rules and messages the plugins shared as copies.
 
-[Unreleased]: https://github.com/bluenostrum/plugin-composer/compare/2.0.0...HEAD
+[Unreleased]: https://github.com/bluenostrum/plugin-composer/compare/2.0.1...HEAD
+[2.0.1]: https://github.com/bluenostrum/plugin-composer/compare/2.0.0...2.0.1
 [2.0.0]: https://github.com/bluenostrum/plugin-composer/compare/1.2.1...2.0.0
 [1.2.1]: https://github.com/bluenostrum/plugin-composer/compare/1.2.0...1.2.1
 [1.2.0]: https://github.com/bluenostrum/plugin-composer/compare/1.1.0...1.2.0
