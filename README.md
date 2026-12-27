@@ -11,7 +11,7 @@ It is a library for the plugins (`bluenostrum/plugin-phpstan`, `plugin-psalm`, `
 
 The package is published under the MIT licence. Its API is shaped by what
 the bluenostrum plugins need: a plugin of your own may build on it to read `extra.bluenostrum` and
-refuse settings the same way, under semantic versioning. It needs PHP 8.6 or later.
+refuse settings the same way, under semantic versioning. It needs PHP 8.6.1 or later.
 
 ## Installation
 
