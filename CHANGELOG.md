@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The repository develops against the bluenostrum plugins' latest releases. `main` is aliased as `2.x-dev`, so the plugins, which require plugin-composer `^2.0`, resolve against it.
+
 ## [2.0.1] - 2026-12-27
 
 ### Changed

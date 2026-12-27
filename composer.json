@@ -25,14 +25,14 @@
         "php": "^8.6.1"
     },
     "require-dev": {
-        "bluenostrum/plugin-captainhook": "^3.0.0",
-        "bluenostrum/plugin-dependency-analyser": "^3.0.0",
-        "bluenostrum/plugin-infection": "^3.0.0",
-        "bluenostrum/plugin-phpcs": "^3.0.0",
-        "bluenostrum/plugin-phpstan": "^3.0.0",
-        "bluenostrum/plugin-phpunit": "^2.0.0",
-        "bluenostrum/plugin-psalm": "^2.0.0",
-        "bluenostrum/plugin-rector": "^3.0.0",
+        "bluenostrum/plugin-captainhook": "^3.0.1",
+        "bluenostrum/plugin-dependency-analyser": "^3.0.1",
+        "bluenostrum/plugin-infection": "^3.0.1",
+        "bluenostrum/plugin-phpcs": "^3.0.1",
+        "bluenostrum/plugin-phpstan": "^3.0.1",
+        "bluenostrum/plugin-phpunit": "^2.0.1",
+        "bluenostrum/plugin-psalm": "^2.1.0",
+        "bluenostrum/plugin-rector": "^3.0.1",
         "php-parallel-lint/php-parallel-lint": "^1.4",
         "roave/security-advisories": "dev-latest"
     },
@@ -59,7 +59,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "1.x-dev"
+            "dev-main": "2.x-dev"
         },
         "captainhook": {
             "config": "vendor/bluenostrum/plugin-captainhook/captainhook.json",

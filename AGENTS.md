@@ -10,7 +10,7 @@ This is the library every bluenostrum tool plugin shares (`bluenostrum/plugin-co
 
 Every tool runs as a Composer command a sibling bluenostrum plugin provides, each owning its whole command line (no path or option narrows a run): `phpstan`, `psalm`, `phpunit`, `phpcs` (`--fix` runs phpcbf), `rector` (`--fix` rewrites), `fix` (rector then phpcs, both fixing), `lint`, `deps`, `coverage`, `infection` (whole tree, CI, 100% MSI; `--diff` the files changed against `origin/main`). Also `composer audit`, `composer validate --strict`, `composer normalize --dry-run`. A scoped run by hand goes to the tool itself on the configuration the commands write under `var/`: `vendor/bin/phpstan analyse -c var/phpstan.neon src`, `vendor/bin/psalm -c var/psalm.xml src`, `vendor/bin/phpunit -c var/phpunit.xml tests/ProjectTest.php`, `vendor/bin/phpcbf --standard=var/phpcs.xml.dist src`.
 
-The plugins require this package and this package require-devs the plugins, so `extra.branch-alias` maps `dev-main` to `1.x-dev`: the root package then satisfies their `^1.0`.
+The plugins require this package and this package require-devs the plugins, so `extra.branch-alias` maps `dev-main` to `2.x-dev`: the root package then satisfies their `^2.0`. Move the alias with each major.
 
 | Command | Runs | Use |
 |---|---|---|
